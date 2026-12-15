@@ -1,0 +1,544 @@
+{
+  "metadata": {
+    "generated_at_utc": "2026-12-15T05:29:10.488251+00:00",
+    "role": "Software Engineer",
+    "location": "Texas, USA",
+    "country_code": "us",
+    "data_source": "Adzuna API",
+    "data_mode": "live_api",
+    "currency": "USD",
+    "salary_period": "annual",
+    "posting_count_scope": "Unique core occupation-match postings retrieved and analysed; adjacent occupations are disclosed separately; not a census of all vacancies"
+  },
+  "summary": "The search retrieved 22 core occupation-match advertisements for Software Engineer in Texas, USA. Another 13 adjacent-occupation advertisements were classified separately and excluded from the primary market metrics. 22 of 22 dated core-match postings were published in the last 30 days. 11 core-match postings (50.0%) contain non-predicted comparable advertised pay; the sample median is 125,000 USD per annual.",
+  "demand_volume": {
+    "raw_unique_postings_retrieved": 85,
+    "core_match_postings_analysed": 22,
+    "adjacent_match_postings": 13,
+    "adjacent_match_titles": [
+      {
+        "title": "Full-stack Engineer 4 (TypeScript, Python, and AWS)",
+        "posting_count": 1
+      },
+      {
+        "title": "SDET - Software Development Engineer in Test (Cypress | QTest | Postman | Cyara)",
+        "posting_count": 1
+      },
+      {
+        "title": "Software Test Engineer",
+        "posting_count": 1
+      },
+      {
+        "title": "Application Developer / Architect - Telecom",
+        "posting_count": 1
+      },
+      {
+        "title": "Full Stack Engineer",
+        "posting_count": 1
+      },
+      {
+        "title": "Junior Software Engineer (Git)/Junior Data Scientist – Remote",
+        "posting_count": 1
+      },
+      {
+        "title": "Junior Data Warehouse Developer/Junior Software Engineer – Remote",
+        "posting_count": 1
+      },
+      {
+        "title": "Full Stack Developer - Intermediate",
+        "posting_count": 1
+      },
+      {
+        "title": "Python Backend Engineer",
+        "posting_count": 1
+      },
+      {
+        "title": "Backend Developer",
+        "posting_count": 1
+      }
+    ],
+    "role_matched_postings_analysed": 22,
+    "excluded_nonmatching_postings": 50,
+    "classified_relevant_postings": 35,
+    "relevance_share_percent": 41.2,
+    "core_relevance_share_percent": 25.9,
+    "distinct_employer_labels": 17,
+    "unique_core_postings_analysed": 22,
+    "postings_with_dates": 22,
+    "postings_created_last_30_days": 22,
+    "recent_share_percent": 100.0,
+    "most_common_titles": [
+      {
+        "title": "Software Engineer III - Backend Data Engineer",
+        "count": 2
+      },
+      {
+        "title": "Sr. Software Engineer",
+        "count": 1
+      },
+      {
+        "title": "Senior Software Engineer – Java & Agentic AI || Irving, TX || Contract",
+        "count": 1
+      },
+      {
+        "title": "Senior Software Engineer",
+        "count": 1
+      },
+      {
+        "title": "Senior Software Engineer - Java",
+        "count": 1
+      },
+      {
+        "title": "Senior Software Engineer – Oracle Application Developer",
+        "count": 1
+      },
+      {
+        "title": "Senior Java Software Engineer – Kafka, MongoDB, Kubernetes & Azure",
+        "count": 1
+      },
+      {
+        "title": "Full Stack Software Engineer – Python, React & AWS",
+        "count": 1
+      }
+    ],
+    "scope_note": "Core occupation-match unique advertisements returned by the configured provider; adjacent occupations are disclosed separately; not a census of all vacancies.",
+    "relevance_method": "Deterministic job-title rules classify advertisements as core, adjacent or non-match; adjacent occupations are not used in primary metrics and description-only mentions do not qualify."
+  },
+  "compensation": {
+    "currency": "USD",
+    "period": "annual",
+    "disclosed_postings": 11,
+    "total_postings": 22,
+    "disclosure_share_percent": 50.0,
+    "minimum": 98789.0,
+    "percentile_25": 111580.0,
+    "median": 125000.0,
+    "percentile_75": 163036.25,
+    "maximum": 173350.0,
+    "salary_observations": [
+      {
+        "posting_id": "adzuna:6004549801",
+        "midpoint": 98789.0,
+        "salary_min": 96553.0,
+        "salary_max": 101025.0,
+        "period": "annual",
+        "period_is_assumed": true
+      },
+      {
+        "posting_id": "adzuna:6004549181",
+        "midpoint": 101920.0,
+        "salary_min": 99840.0,
+        "salary_max": 104000.0,
+        "period": "annual",
+        "period_is_assumed": true
+      },
+      {
+        "posting_id": "adzuna:6004417815",
+        "midpoint": 125000.0,
+        "salary_min": 120000.0,
+        "salary_max": 130000.0,
+        "period": "annual",
+        "period_is_assumed": true
+      },
+      {
+        "posting_id": "adzuna:6004381300",
+        "midpoint": 119600.0,
+        "salary_min": 114400.0,
+        "salary_max": 124800.0,
+        "period": "annual",
+        "period_is_assumed": true
+      },
+      {
+        "posting_id": "adzuna:6004377374",
+        "midpoint": 140400.0,
+        "salary_min": 135200.0,
+        "salary_max": 145600.0,
+        "period": "annual",
+        "period_is_assumed": true
+      },
+      {
+        "posting_id": "adzuna:6004372462",
+        "midpoint": 161200.0,
+        "salary_min": 156000.0,
+        "salary_max": 166400.0,
+        "period": "annual",
+        "period_is_assumed": true
+      },
+      {
+        "posting_id": "adzuna:6004372277",
+        "midpoint": 108160.0,
+        "salary_min": 104000.0,
+        "salary_max": 112320.0,
+        "period": "annual",
+        "period_is_assumed": true
+      },
+      {
+        "posting_id": "adzuna:6000450672",
+        "midpoint": 115000.0,
+        "salary_min": 110000.0,
+        "salary_max": 120000.0,
+        "period": "annual",
+        "period_is_assumed": true
+      },
+      {
+        "posting_id": "adzuna:5999247465",
+        "midpoint": 173350.0,
+        "salary_min": 133300.0,
+        "salary_max": 213400.0,
+        "period": "annual",
+        "period_is_assumed": true
+      },
+      {
+        "posting_id": "adzuna:5997015107",
+        "midpoint": 167500.0,
+        "salary_min": 155000.0,
+        "salary_max": 180000.0,
+        "period": "annual",
+        "period_is_assumed": true
+      },
+      {
+        "posting_id": "adzuna:5972563005",
+        "midpoint": 164872.5,
+        "salary_min": 143545.0,
+        "salary_max": 186200.0,
+        "period": "annual",
+        "period_is_assumed": true
+      }
+    ],
+    "distribution_statistics_withheld": false,
+    "minimum_observations_for_distribution": 5,
+    "statistic_basis": "Per-posting midpoint of non-predicted advertised salary ranges; distribution statistics are shown only when at least five comparable records are available; period-mismatched records excluded",
+    "excluded_salary_records": 11,
+    "predicted_postings_excluded": 11,
+    "period_mismatch_postings_excluded": 0,
+    "invalid_salary_postings_excluded": 0,
+    "missing_salary_postings": 0,
+    "salary_period_is_assumed": true,
+    "salary_period_note": "The configured pay-period assumption is annual; Adzuna search results do not provide per-posting pay-period metadata. Verify the original listing before using these pay-period comparisons.",
+    "statistical_outlier_postings": 0,
+    "statistical_outlier_posting_ids": [],
+    "statistical_outlier_details": [],
+    "outlier_detection_method": "Tukey 1.5×IQR; no outliers flagged or fewer than five salary records"
+  },
+  "skills": [
+    {
+      "skill": "Python",
+      "posting_count": 4,
+      "share_of_postings": 18.2,
+      "supporting_posting_ids": [
+        "adzuna:6004552094",
+        "adzuna:6004549181",
+        "adzuna:6004377374",
+        "adzuna:6004372462"
+      ]
+    },
+    {
+      "skill": "Java",
+      "posting_count": 4,
+      "share_of_postings": 18.2,
+      "supporting_posting_ids": [
+        "adzuna:6004552094",
+        "adzuna:6004549181",
+        "adzuna:6004381300",
+        "adzuna:5999247465"
+      ]
+    },
+    {
+      "skill": "REST APIs",
+      "posting_count": 2,
+      "share_of_postings": 9.1,
+      "supporting_posting_ids": [
+        "adzuna:6004552094",
+        "adzuna:6004549181"
+      ]
+    },
+    {
+      "skill": "SQL",
+      "posting_count": 2,
+      "share_of_postings": 9.1,
+      "supporting_posting_ids": [
+        "adzuna:6004417815",
+        "adzuna:6000450672"
+      ]
+    },
+    {
+      "skill": "AWS",
+      "posting_count": 2,
+      "share_of_postings": 9.1,
+      "supporting_posting_ids": [
+        "adzuna:6004377374",
+        "adzuna:6004372462"
+      ]
+    },
+    {
+      "skill": "Oracle Database",
+      "posting_count": 1,
+      "share_of_postings": 4.5,
+      "supporting_posting_ids": [
+        "adzuna:6004417815"
+      ]
+    },
+    {
+      "skill": "Microsoft Azure",
+      "posting_count": 1,
+      "share_of_postings": 4.5,
+      "supporting_posting_ids": [
+        "adzuna:6004381300"
+      ]
+    },
+    {
+      "skill": "Kubernetes",
+      "posting_count": 1,
+      "share_of_postings": 4.5,
+      "supporting_posting_ids": [
+        "adzuna:6004381300"
+      ]
+    },
+    {
+      "skill": "MongoDB",
+      "posting_count": 1,
+      "share_of_postings": 4.5,
+      "supporting_posting_ids": [
+        "adzuna:6004381300"
+      ]
+    },
+    {
+      "skill": "React",
+      "posting_count": 1,
+      "share_of_postings": 4.5,
+      "supporting_posting_ids": [
+        "adzuna:6004377374"
+      ]
+    },
+    {
+      "skill": "Google Cloud",
+      "posting_count": 1,
+      "share_of_postings": 4.5,
+      "supporting_posting_ids": [
+        "adzuna:6004372277"
+      ]
+    },
+    {
+      "skill": "Microsoft SQL Server",
+      "posting_count": 1,
+      "share_of_postings": 4.5,
+      "supporting_posting_ids": [
+        "adzuna:6000450672"
+      ]
+    },
+    {
+      "skill": "Agile",
+      "posting_count": 1,
+      "share_of_postings": 4.5,
+      "supporting_posting_ids": [
+        "adzuna:5974878565"
+      ]
+    }
+  ],
+  "top_employers": [
+    {
+      "employer": "Pinnacle Technical Resources",
+      "posting_count": 4
+    },
+    {
+      "employer": "Fathom Management LLC",
+      "posting_count": 2
+    },
+    {
+      "employer": "Trend Micro",
+      "posting_count": 2
+    },
+    {
+      "employer": "CDK",
+      "posting_count": 1
+    },
+    {
+      "employer": "TechClub Inc",
+      "posting_count": 1
+    },
+    {
+      "employer": "TekWissen LLC",
+      "posting_count": 1
+    },
+    {
+      "employer": "ReqRoute,Inc",
+      "posting_count": 1
+    },
+    {
+      "employer": "Coinbase",
+      "posting_count": 1
+    },
+    {
+      "employer": "Visa",
+      "posting_count": 1
+    },
+    {
+      "employer": "Self Financial",
+      "posting_count": 1
+    }
+  ],
+  "insights": [
+    {
+      "finding": "The search retrieved 22 unique core occupation-match postings for Software Engineer in Texas, USA.",
+      "confidence": "Medium",
+      "evidence_postings": 22,
+      "rationale": "Postings were deduplicated by provider ID and classified as core, adjacent or non-match using deterministic job-title rules. This is the retrieved sample, not a census of vacancies.",
+      "supporting_posting_ids": [
+        "adzuna:6004567457",
+        "adzuna:6004552094",
+        "adzuna:6004549801",
+        "adzuna:6004549181",
+        "adzuna:6004417815",
+        "adzuna:6004381300",
+        "adzuna:6004377374",
+        "adzuna:6004372462",
+        "adzuna:6004372277",
+        "adzuna:6000450672",
+        "adzuna:5999906419",
+        "adzuna:5999247465",
+        "adzuna:5997015107",
+        "adzuna:5991332221",
+        "adzuna:5989702514",
+        "adzuna:5980497397",
+        "adzuna:5980421498",
+        "adzuna:5978026926",
+        "adzuna:5974936128",
+        "adzuna:5974878565",
+        "adzuna:5974342372",
+        "adzuna:5972563005"
+      ]
+    },
+    {
+      "finding": "50.0% of core-match postings contain comparable, non-predicted advertised pay; the sample median is 125,000 USD per annual.",
+      "confidence": "Medium",
+      "evidence_postings": 11,
+      "rationale": "Computed in Python from non-predicted salary fields with the configured pay-period assumption; predicted, invalid and period-mismatched records are excluded.",
+      "supporting_posting_ids": [
+        "adzuna:6004549801",
+        "adzuna:6004549181",
+        "adzuna:6004417815",
+        "adzuna:6004381300",
+        "adzuna:6004377374",
+        "adzuna:6004372462",
+        "adzuna:6004372277",
+        "adzuna:6000450672",
+        "adzuna:5999247465",
+        "adzuna:5997015107",
+        "adzuna:5972563005"
+      ]
+    },
+    {
+      "finding": "Python appears in 4 of 22 core-match postings (18.2% of the sample).",
+      "confidence": "Low",
+      "evidence_postings": 4,
+      "rationale": "Skill names are matched using a transparent alias dictionary and counted at most once per posting; supporting posting IDs are included in the JSON output.",
+      "supporting_posting_ids": [
+        "adzuna:6004552094",
+        "adzuna:6004549181",
+        "adzuna:6004377374",
+        "adzuna:6004372462"
+      ]
+    },
+    {
+      "finding": "Java appears in 4 of 22 core-match postings (18.2% of the sample).",
+      "confidence": "Low",
+      "evidence_postings": 4,
+      "rationale": "Skill names are matched using a transparent alias dictionary and counted at most once per posting; supporting posting IDs are included in the JSON output.",
+      "supporting_posting_ids": [
+        "adzuna:6004552094",
+        "adzuna:6004549181",
+        "adzuna:6004381300",
+        "adzuna:5999247465"
+      ]
+    },
+    {
+      "finding": "REST APIs appears in 2 of 22 core-match postings (9.1% of the sample).",
+      "confidence": "Low",
+      "evidence_postings": 2,
+      "rationale": "Skill names are matched using a transparent alias dictionary and counted at most once per posting; supporting posting IDs are included in the JSON output.",
+      "supporting_posting_ids": [
+        "adzuna:6004552094",
+        "adzuna:6004549181"
+      ]
+    },
+    {
+      "finding": "SQL appears in 2 of 22 core-match postings (9.1% of the sample).",
+      "confidence": "Low",
+      "evidence_postings": 2,
+      "rationale": "Skill names are matched using a transparent alias dictionary and counted at most once per posting; supporting posting IDs are included in the JSON output.",
+      "supporting_posting_ids": [
+        "adzuna:6004417815",
+        "adzuna:6000450672"
+      ]
+    },
+    {
+      "finding": "AWS appears in 2 of 22 core-match postings (9.1% of the sample).",
+      "confidence": "Low",
+      "evidence_postings": 2,
+      "rationale": "Skill names are matched using a transparent alias dictionary and counted at most once per posting; supporting posting IDs are included in the JSON output.",
+      "supporting_posting_ids": [
+        "adzuna:6004377374",
+        "adzuna:6004372462"
+      ]
+    }
+  ],
+  "recommendations": {
+    "suggested_job_title": "Software Engineer",
+    "salary_band": "111,580–163,036 USD per annual",
+    "salary_band_basis": "Middle 50% (25th–75th percentile) of per-posting midpoints from at least five core-match, non-predicted advertised salary records. Descriptive only, not a guaranteed offer recommendation.",
+    "top_skills_to_highlight": [
+      "Python",
+      "Java",
+      "REST APIs",
+      "SQL",
+      "AWS",
+      "Oracle Database",
+      "Microsoft Azure",
+      "Kubernetes"
+    ],
+    "job_description_guidance": [
+      "Prioritize skills with the highest posting counts; review each skill's evidence count before treating it as a must-have.",
+      "Use the requested occupation title and explicitly state seniority, location and work mode.",
+      "Validate any descriptive salary band against internal compensation ranges before publishing."
+    ]
+  },
+  "hiring_outlook": "Competitive",
+  "hiring_outlook_reason": "The retrieved sample contains 22 core-match postings across 17 distinct employer labels. Adzuna job ads do not expose candidate supply, applicant volume, time-to-hire or offer acceptance; Competitive is therefore a provisional planning label, not evidence of a talent shortage.",
+  "run_notes": {
+    "questions_asked": [
+      "Which discipline do you mean by 'Engineer' (for example, software, civil, mechanical, or electrical)?",
+      "Should I search all of Texas, or a particular city/metro area within it?"
+    ],
+    "answers_received": {
+      "role_specialization": "software",
+      "location_scope": "all of Texas",
+      "work_mode": "any"
+    },
+    "assumptions": [
+      "Explicit clarification answers take precedence over model-resolved values.",
+      "This sample report was reprocessed offline with project version 1.1.3; the Adzuna API was not queried again."
+    ],
+    "searches_performed": [
+      "Software Engineer",
+      "Software Developer",
+      "Software Development Engineer",
+      "Backend Software Engineer",
+      "Software Engineer jobs"
+    ],
+    "search_retries": 1,
+    "postings_retrieved": 85,
+    "postings_analysed": 22,
+    "postings_rejected": 50,
+    "batch_count": 3,
+    "warnings": [
+      "Search broadened (retry 1/2) because only 11 unique postings were retrieved. Geography was preserved.",
+      "Excluded 11 predicted salary estimate(s) from advertised-pay statistics.",
+      "Pay period 'annual' is a configured assumption because Adzuna search results do not provide per-posting pay-period metadata; verify original listings.",
+      "Skill frequencies are observed mentions in job titles and Adzuna-returned description text, which may be snippet-length or truncated; counts may understate full job requirements.",
+      "Classified 13 adjacent-occupation posting(s) separately; they are excluded from the primary market metrics and listed in the adjacent-postings audit file.",
+      "Excluded 50 of 85 unique retrieved advertisements because their titles did not match the requested occupation rules.",
+      "Explicit clarification answers take precedence over model-resolved values.",
+      "This sample report was reprocessed offline with project version 1.1.3; the Adzuna API was not queried again."
+    ]
+  }
+}

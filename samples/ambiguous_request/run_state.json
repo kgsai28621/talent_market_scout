@@ -1,0 +1,52 @@
+{
+  "role": "Software Engineer",
+  "location": "Texas, USA",
+  "search_plan": {
+    "title_variants": [
+      "Software Engineer",
+      "Software Developer",
+      "Software Development Engineer",
+      "Backend Software Engineer",
+      "Software Engineer jobs"
+    ],
+    "location": "Texas, USA",
+    "country_code": "us",
+    "date_range_days": 30,
+    "results_per_page": 25,
+    "desired_postings": 25,
+    "rationale": "The user specified 'Texas, USA' so the country code is 'us'. The title variants are realistic for a software engineering role in the US, with common variations used in job ads. The date window is 30 days and the result target is 50 postings."
+  },
+  "search_queries": [
+    "Software Engineer",
+    "Software Developer",
+    "Software Development Engineer",
+    "Backend Software Engineer",
+    "Software Engineer jobs"
+  ],
+  "search_attempts": 1,
+  "search_warnings": [
+    "Search broadened (retry 1/2) because only 11 unique postings were retrieved. Geography was preserved."
+  ],
+  "relevance_diagnostics": {
+    "raw_unique_postings": 85,
+    "core_match_postings": 24,
+    "adjacent_match_postings": 11,
+    "non_match_postings": 50,
+    "role_matched_postings": 24,
+    "classified_relevant_postings": 35,
+    "excluded_postings": 50
+  },
+  "raw_unique_postings": 85,
+  "core_match_postings": 22,
+  "adjacent_match_postings": 13,
+  "non_match_postings": 50,
+  "report_reprocessed_with_version": "1.1.3",
+  "live_api_refetched": false,
+  "classification_counts": {
+    "core": 22,
+    "adjacent": 13,
+    "non_match": 50
+  },
+  "distinct_employer_labels": 17,
+  "salary_outlier_details": []
+}

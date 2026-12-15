@@ -1,0 +1,54 @@
+{
+  "role": "Data Analyst",
+  "location": "Bengaluru, India",
+  "search_plan": {
+    "title_variants": [
+      "Data Analyst",
+      "Business Intelligence Analyst",
+      "BI Analyst",
+      "Reporting Analyst",
+      "Data Analyst vacancies"
+    ],
+    "location": "Bengaluru, India",
+    "country_code": "in",
+    "date_range_days": 30,
+    "results_per_page": 25,
+    "desired_postings": 15,
+    "rationale": "For Indian city Bengaluru, use 'in' as country code. The title variants include the city name for local relevance and the country code 'in' as specified."
+  },
+  "search_queries": [
+    "Data Analyst",
+    "Business Intelligence Analyst",
+    "BI Analyst",
+    "Reporting Analyst",
+    "Data Analyst jobs"
+  ],
+  "search_attempts": 2,
+  "search_warnings": [
+    "Adzuna returned HTTP 503 after 3 attempt(s): Uh oh, something isn't right Well this is embarrassing... Something, somewhere has gone wrong. Sorry for the inconvenience! Our developers have been notified and are working furiously to fix this. Please try refreshing this page in a few minutes. nginx / 503",
+    "Search broadened (retry 1/2) because only 5 unique postings were retrieved. Geography was preserved.",
+    "Search broadened (retry 2/2) because only 5 unique postings were retrieved. Geography was preserved."
+  ],
+  "relevance_diagnostics": {
+    "raw_unique_postings": 60,
+    "core_match_postings": 5,
+    "adjacent_match_postings": 10,
+    "non_match_postings": 45,
+    "role_matched_postings": 5,
+    "classified_relevant_postings": 15,
+    "excluded_postings": 45
+  },
+  "raw_unique_postings": 60,
+  "core_match_postings": 5,
+  "adjacent_match_postings": 10,
+  "non_match_postings": 45,
+  "report_reprocessed_with_version": "1.1.3",
+  "live_api_refetched": false,
+  "classification_counts": {
+    "core": 5,
+    "adjacent": 10,
+    "non_match": 45
+  },
+  "distinct_employer_labels": 4,
+  "salary_outlier_details": []
+}

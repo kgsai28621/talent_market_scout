@@ -1,0 +1,11 @@
+{
+  "sample_name": "ambiguous_request",
+  "data_source": "Adzuna API (live data from a user-supplied saved run)",
+  "original_generated_at_utc": "2026-12-15T05:29:10.488251+00:00",
+  "report_reprocessed_with_version": "1.1.3",
+  "live_api_refetched": false,
+  "original_run_directory": "run_20261215_052910",
+  "original_question_count": 2,
+  "duplicate_question_topic_was_present": false,
+  "note": "The JSON and Markdown report were recalculated with the current deterministic analytics. The original interaction transcript is retained verbatim. Re-run the scenario with this version to create a fresh interaction transcript."
+}

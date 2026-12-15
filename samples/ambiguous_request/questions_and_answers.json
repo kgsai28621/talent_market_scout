@@ -1,0 +1,21 @@
+{
+  "questions_asked": [
+    "Which discipline do you mean by 'Engineer' (for example, software, civil, mechanical, or electrical)?",
+    "Should I search all of Texas, or a particular city/metro area within it?"
+  ],
+  "answers": {
+    "role_specialization": "software",
+    "location_scope": "all of Texas",
+    "work_mode": "any"
+  },
+  "question_count_as_recorded": 2,
+  "deduplicated_question_topics": [
+    "Which discipline do you mean by 'Engineer' (for example, software, civil, mechanical, or electrical)?",
+    "Should I search all of Texas, or a particular city/metro area within it?"
+  ],
+  "v1_1_3_deduplicated_question_preview": [
+    "Which discipline do you mean by 'Engineer' (for example, software, civil, mechanical, or electrical)?",
+    "Should I search all of Texas, or a particular city/metro area within it?"
+  ],
+  "duplicate_question_topic_was_present": false
+}
